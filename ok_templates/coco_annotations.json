@@ -2366,6 +2366,18 @@
     },
     {
       "id": 309,
+      "file_name": "63.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 310,
+      "file_name": "64.png",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 311,
       "file_name": "echo_box.png",
       "width": 2560,
       "height": 1440
@@ -5695,36 +5707,6 @@
       "segmentation": []
     },
     {
-      "id": 324,
-      "image_id": 154,
-      "category_id": 161,
-      "bbox": [
-        1197.8786197137904,
-        799.2471722655,
-        20.910964246782896,
-        22.43176164654892
-      ],
-      "area": 469.0697657833403,
-      "iscrowd": 0,
-      "ignore": 0,
-      "segmentation": []
-    },
-    {
-      "id": 326,
-      "image_id": 156,
-      "category_id": 192,
-      "bbox": [
-        1197.8786197137904,
-        799.2471722655,
-        20.910964246782896,
-        22.43176164654892
-      ],
-      "area": 469.0697657833403,
-      "iscrowd": 0,
-      "ignore": 0,
-      "segmentation": []
-    },
-    {
       "id": 328,
       "image_id": 158,
       "category_id": 185,
@@ -6643,8 +6625,38 @@
     },
     {
       "id": 463,
-      "image_id": 309,
+      "image_id": 310,
       "category_id": 302,
+      "bbox": [
+        1433.9176432940983,
+        958.6137615730172,
+        30.623501318268836,
+        29.10609791183913
+      ],
+      "area": 891.3306277728674,
+      "iscrowd": 0,
+      "ignore": 0,
+      "segmentation": []
+    },
+    {
+      "id": 464,
+      "image_id": 309,
+      "category_id": 303,
+      "bbox": [
+        1433.9176432940983,
+        958.6137615730172,
+        30.623501318268836,
+        29.10609791183913
+      ],
+      "area": 891.3306277728674,
+      "iscrowd": 0,
+      "ignore": 0,
+      "segmentation": []
+    },
+    {
+      "id": 465,
+      "image_id": 311,
+      "category_id": 304,
       "bbox": [
         484.0,
         505.0,
@@ -6655,9 +6667,9 @@
       "iscrowd": 0
     },
     {
-      "id": 464,
-      "image_id": 309,
-      "category_id": 303,
+      "id": 466,
+      "image_id": 311,
+      "category_id": 305,
       "bbox": [
         719.0,
         505.0,
@@ -6668,9 +6680,9 @@
       "iscrowd": 0
     },
     {
-      "id": 465,
-      "image_id": 309,
-      "category_id": 304,
+      "id": 467,
+      "image_id": 311,
+      "category_id": 306,
       "bbox": [
         954.0,
         505.0,
@@ -6681,9 +6693,9 @@
       "iscrowd": 0
     },
     {
-      "id": 466,
-      "image_id": 309,
-      "category_id": 305,
+      "id": 468,
+      "image_id": 311,
+      "category_id": 307,
       "bbox": [
         1189.0,
         505.0,
@@ -6694,9 +6706,9 @@
       "iscrowd": 0
     },
     {
-      "id": 467,
-      "image_id": 309,
-      "category_id": 306,
+      "id": 469,
+      "image_id": 311,
+      "category_id": 308,
       "bbox": [
         1424.0,
         505.0,
@@ -6707,9 +6719,9 @@
       "iscrowd": 0
     },
     {
-      "id": 468,
-      "image_id": 309,
-      "category_id": 307,
+      "id": 470,
+      "image_id": 311,
+      "category_id": 309,
       "bbox": [
         249.0,
         788.0,
@@ -6720,9 +6732,9 @@
       "iscrowd": 0
     },
     {
-      "id": 469,
-      "image_id": 309,
-      "category_id": 308,
+      "id": 471,
+      "image_id": 311,
+      "category_id": 310,
       "bbox": [
         484.0,
         788.0,
@@ -6733,9 +6745,9 @@
       "iscrowd": 0
     },
     {
-      "id": 470,
-      "image_id": 309,
-      "category_id": 309,
+      "id": 472,
+      "image_id": 311,
+      "category_id": 311,
       "bbox": [
         62.0,
         760.0,
@@ -6746,9 +6758,9 @@
       "iscrowd": 0
     },
     {
-      "id": 471,
-      "image_id": 309,
-      "category_id": 310,
+      "id": 473,
+      "image_id": 311,
+      "category_id": 312,
       "bbox": [
         62.0,
         900.0,
@@ -6759,9 +6771,9 @@
       "iscrowd": 0
     },
     {
-      "id": 472,
-      "image_id": 309,
-      "category_id": 311,
+      "id": 474,
+      "image_id": 311,
+      "category_id": 313,
       "bbox": [
         62.0,
         1020.0,
@@ -6772,9 +6784,9 @@
       "iscrowd": 0
     },
     {
-      "id": 473,
-      "image_id": 309,
-      "category_id": 312,
+      "id": 475,
+      "image_id": 311,
+      "category_id": 314,
       "bbox": [
         62.0,
         1200.0,
@@ -6785,9 +6797,9 @@
       "iscrowd": 0
     },
     {
-      "id": 474,
-      "image_id": 309,
-      "category_id": 313,
+      "id": 476,
+      "image_id": 311,
+      "category_id": 315,
       "bbox": [
         249.0,
         505.0,
@@ -7600,7 +7612,7 @@
       "supercategory": ""
     },
     {
-      "id": 161,
+      "id": 302,
       "name": "has_target_cloud",
       "supercategory": ""
     },
@@ -7755,7 +7767,7 @@
       "supercategory": ""
     },
     {
-      "id": 192,
+      "id": 303,
       "name": "no_target_cloud",
       "supercategory": ""
     },
@@ -8305,62 +8317,62 @@
       "supercategory": ""
     },
     {
-      "id": 302,
+      "id": 304,
       "name": "echo_box_item_1",
       "supercategory": ""
     },
     {
-      "id": 303,
+      "id": 305,
       "name": "echo_box_item_2",
       "supercategory": ""
     },
     {
-      "id": 304,
+      "id": 306,
       "name": "echo_box_item_3",
       "supercategory": ""
     },
     {
-      "id": 305,
+      "id": 307,
       "name": "echo_box_item_4",
       "supercategory": ""
     },
     {
-      "id": 306,
+      "id": 308,
       "name": "echo_box_item_5",
       "supercategory": ""
     },
     {
-      "id": 307,
+      "id": 309,
       "name": "echo_box_item_6",
       "supercategory": ""
     },
     {
-      "id": 308,
+      "id": 310,
       "name": "echo_box_item_7",
       "supercategory": ""
     },
     {
-      "id": 309,
+      "id": 311,
       "name": "echo_box_sidebar_anchor",
       "supercategory": ""
     },
     {
-      "id": 310,
+      "id": 312,
       "name": "echo_box_special_normal",
       "supercategory": ""
     },
     {
-      "id": 311,
+      "id": 313,
       "name": "echo_box_special_hover",
       "supercategory": ""
     },
     {
-      "id": 312,
+      "id": 314,
       "name": "echo_box_special_selected",
       "supercategory": ""
     },
     {
-      "id": 313,
+      "id": 315,
       "name": "echo_box_item_1_selected",
       "supercategory": ""
     }
